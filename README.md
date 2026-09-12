@@ -13,7 +13,7 @@ Built to answer a question stopwatches can't: given a swimmer's aerobic ceiling 
 | D′ reserve | Anaerobic budget spent above critical velocity and partially recovered below it |
 | Lactate proxy | One-compartment model: nonlinear production above CV, first-order clearance toward baseline |
 
-The three pieces interact, which is the point — a pacing shape that looks fastest on paper often bottoms out D′ before the last 50, and the model flags that rather than reporting a time no one could hold.
+The three pieces interact, which is the point: a pacing shape that looks fastest on paper often bottoms out D′ before the last 50, and the model flags that rather than reporting a time no one could hold.
 
 ## Two modes
 
@@ -48,7 +48,7 @@ streamlit run app.py
 
 ## Data you need
 
-Minimum useful input is a set of 4 × 50 splits plus breakout distances at the start and three turns. Default parameter values are illustrative — meaningful athlete-specific output requires fitting CV, D′ and the decay constants from real trial times, 15 m timings and stroke metrics.
+Minimum useful input is a set of 4 × 50 splits plus breakout distances at the start and three turns. Default parameter values are illustrative, and meaningful athlete-specific output requires fitting CV, D′ and the decay constants from real trial times, 15 m timings and stroke metrics.
 
 ## Limitations
 
